@@ -1,7 +1,7 @@
 **Note:** `sound` is the only required property
 **Property**|**Type**|**Default**|**Description**
 :-----:|:-----:|:-----:|:-----
-sound|Identifier|N/A| The sound you want played. Like `entity.ghast.scream`. If you're playing a sound from somewhere that's not minecraft, like a mod or a resource pack, you must include the namespace, like `modid:some_sound`. [Here's a list of vanilla sound events](https://minecraft.fandom.com/wiki/Sounds.json#Sound_events)
+sound|Identifier (String)|N/A| The sound you want played. Like `entity.ghast.scream`. If you're playing a sound from somewhere that's not minecraft, like a mod or a resource pack, you must include the namespace, like `modid:some_sound`. [Here's a list of vanilla sound events](https://minecraft.fandom.com/wiki/Sounds.json#Sound_events)
 volume|Float|1.0|How loud the sound is. If it's less than 1, than the volume decreases. If it's greater than one, then the range of the sound is 16*volume with the sound getting quieter the further you are from it
 pitch|Float (0.5-2.0)|1.0|The pitch of the sound, 1 being the normal pitch. 0.5 is an octave down, and 2.0 is an octave up. This also affects the length of the sound, the higher the pitch, the shorter the sound, and vice versa
 offset|Array of 3 Doubles|[0,0,0]|The position offset of where the sound is played
