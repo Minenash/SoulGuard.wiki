@@ -1,7 +1,7 @@
 **Option**|**Type**|**Default**|**Description**
 -----:|:-----:|:-----:|:-----
 minutes_until_soul_is_visible_to_all_players|Integer|-1 (disabled)|How many minutes until the soul is visible everyone, not just the soul owner (aka releasing the soul & allowing other players to collect the soul)
-minutes_until_soul_despawns|Integer|-1 (disabled)|How many minutes until the soul de-spawns and the soul is lost forever
+minutes_until_soul_despawns|Integer|-1 (disabled)|How many minutes until the soul will de-spawn. When a soul de-spawns the contents are deleted and lost forever.
 percent_xp_lost_on_death|Integer (0-100)|0|When the player died, how much of the xp is totally lost.
 percent_xp_dropped_on_death_after_loss|Integer (0-100)|0|How much of the xp after the loss from the config option above is dropped on the ground instead of stored in the soul
 drop_reward_xp_when_killed_by_player|Boolean|true|When a player dies in vanilla minecraft, the player drops 7 x their_xp_level capped at 100. If this is enabled, this xp is dropped, and removed from the calculations done by the above two config options
