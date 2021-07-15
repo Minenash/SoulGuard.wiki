@@ -5,7 +5,7 @@ count|Integer|1|How many particles spawn. There's some special things that happe
 speed|Double|1| The speed of the particles
 delta|Array of 3 Doubles|[0,0,0]The size of the box the particles can spawn in
 offset|Array of 3 Doubles|[0,0,0]|The position offset of where the particle is spawned
-frequency|Integer|1|The amount of ticks between the playing of the sound
+frequency|Integer|1|The amount of ticks between the playing of the particle effect
 delay|Integer|0| The delay in ticks for starting the timer for the config option above. This allows you to do cool timings
 
 ### Exceptions to what the above arguments do (when count = 0)
