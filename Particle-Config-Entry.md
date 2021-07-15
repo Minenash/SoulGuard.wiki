@@ -1,6 +1,6 @@
 **Property**|**Type**|**Default**|**Description**
 :-----:|:-----:|:-----:|:-----
-type|Particle Name| N/A
+type|Particle Name|N/A| The name of the particle. [Here's a list](https://minecraft.fandom.com/wiki/Particles)
 count|Integer|1|How many particles spawn. There's some special things that happen when it's set to 0, see the table below
 speed|Double|1| The speed of the particles
 delta|Array of 3 Doubles|[0,0,0]The size of the box the particles can spawn in
