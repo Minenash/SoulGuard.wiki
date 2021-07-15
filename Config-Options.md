@@ -1,6 +1,6 @@
 **Option**|**Type**|**Default**|**Description**
 -----:|:-----:|:-----:|:-----
-minutes_until_soul_is_visible_to_all_players|Integer|-1 (disabled)|How many minutes until the soul is visible to everyone, not just the soul owner (aka releasing the soul)
+minutes_until_soul_is_visible_to_all_players|Integer|-1 (disabled)|How many minutes until the soul is visible everyone, not just the soul owner (aka releasing the soul & allowing other players to collect the soul)
 minutes_until_soul_despawns|Integer|-1 (disabled)|How many minutes until the soul de-spawns and the soul is lost forever
 percent_xp_lost_on_death|Integer (0-100)|0|When the player died, how much of the xp is totally lost.
 percent_xp_dropped_on_death_after_loss|Integer (0-100)|0|How much of the xp after the loss from the config option above is dropped on the ground instead of stored in the soul
