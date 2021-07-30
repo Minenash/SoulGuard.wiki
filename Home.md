@@ -1,1 +1,2 @@
-Welcome to the SoulGuard wiki! More to come soon!
+Welcome to the SoulGuard wiki! 
+Here you will find a lot of information on how to configure your souls to be just the way you want them to be. Everything from how to configure the particles and sounds to all of the config options. Enjoy!
