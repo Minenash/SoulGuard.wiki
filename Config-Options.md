@@ -1,10 +1,10 @@
 **Option**|**Type**|**Default**|**Description**
 -----:|:-----:|:-----:|:-----
-minutes_until_soul_is_visible_to_all_players|Integer|-1 (disabled)|How many minutes until the soul is visible everyone, not just the soul owner (aka releasing the soul & allowing other players to collect the soul)
+minutes_until_soul_is_visible_to_all_players|Integer|-1 (disabled)|How many minutes until the soul is visible to everyone, not just the soul owner (aka releasing the soul & allowing other players to collect the soul)
 minutes_until_soul_despawns|Integer|-1 (disabled)|How many minutes until the soul will de-spawn. When a soul de-spawns its contents are deleted and lost forever.
-percent_xp_lost_on_death|Integer (0-100)|0|When a player dies, how much of their xp is totally lost and deleted.
-percent_xp_dropped_on_death_after_loss|Integer (0-100)|0|How much of their xp after the loss from the config option above is dropped on the ground instead of stored in the soul
-drop_reward_xp_when_killed_by_player|Boolean|true|When a player dies in vanilla minecraft, the player drops 7 x their_xp_level capped at 100. If this is enabled, this xp is dropped, and removed from the calculations done by the above two config options
+percent_xp_lost_on_death|Integer (0-100)|0|When a player dies, how much of their XP is totally lost and deleted.
+percent_xp_dropped_on_death_after_loss|Integer (0-100)|0|How much of their XP after the loss from the config option above is dropped on the ground instead of stored in the soul
+drop_reward_xp_when_killed_by_player|Boolean|true|When a player dies in vanilla minecraft, the player drops 7 x their_xp_level capped at 100. If this is enabled, this XP is dropped, and removed from the calculations done by the above two config options. This can be used somewhat as a reward for PvP. But the addon SoulStealer will cover more PvP features.
 allow_players_to_inspect_their_souls|Boolean|true|Allows players to see, but not edit, the contents of their souls
 allow_players_to_teleport_to_their_soul|Boolean|true|Allows players to teleport to their souls
 timezone_offset|utc offset or `system`|`system`|If you want to change the timezone used in the [Info] hover in commands, set this to the utc offset of the time zone you want. The format is `(-)XX:XX`For example, Eastern Standard Time (US) would be `-05:00` and Central European Time would be `01:00`
